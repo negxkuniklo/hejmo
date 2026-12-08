@@ -1,9 +1,10 @@
 # Hejmo
 
-*Bonvenon, ĉiuj!* 
+*Bonvenon, ĉiuj!*
 
 ## 更新情報
 
+- 20261208: [NonnaSansJPEO](https://github.com/negxkuniklo/NonnaSansJPEO)を公開し、当サイトの使用フォントも変更しました。
 - 20261121: [ひと年齢↔うさぎ年齢](hito-usagi.html)を公開しました。
 - 20261117: HejmoのURLが変わりました。<https://Negxkuniklo.github.io/hejmo> → <https://negxkuniklo.net>
 - 20261107: [Teumo](Teumo.html)を公開しました。
@@ -24,13 +25,12 @@
 
 雪うさぎ（北海道産天然雪100％使用）
 
-
 ## 自己紹介
 
-ウサ娘プリティーバニー  
-情報系の大学を卒業しましたが、アスタリスクでピラミッドを作ることしかできません。（敗北+1）  
-OSSやLinux、それから万年筆なんかが好きです。  
-うさぎとアップルミントを育ててます。  
+ウサ娘プリティーバニー
+情報系の大学を卒業しましたが、アスタリスクでピラミッドを作ることしかできません。（敗北+1）
+OSSやLinux、それから万年筆なんかが好きです。
+うさぎとアップルミントを育ててます。
 
 - 言語
   - Esperanto
@@ -44,8 +44,8 @@ OSSやLinux、それから万年筆なんかが好きです。
 - VRChat
    - みみのこ
    - マリシア
-- 合気道やってます。  
-    合気会: 二級  
+- 合気道やってます。
+    合気会: 二級
 
 ## リンク
 
@@ -53,6 +53,7 @@ OSSやLinux、それから万年筆なんかが好きです。
 
 - [Kernel](KernelIndex.html): 人生哲学
 - [GitHub](https://github.com/Negxkuniklo?tab=repositories): リポジトリ
+-  [NonnaSansJPEO](https://github.com/negxkuniklo/NonnaSansJPEO): [ほのか新丸ゴシック](https://font.gloomy.jp/honoka-maru-gothic-dl.html)をベースにしたフォント。
 - [Chrome拡張機能](Chrome拡張機能.html): ChromeWebストアに公開している拡張機能
 - [タロットカードバトル](タロットカードバトル.html): タロットカードを使ったTCG。
 - [探偵昇格試験「消えた懐中時計の謎」](./探偵昇格試験「消えた懐中時計の謎」/question.html): 推理ゲーム
