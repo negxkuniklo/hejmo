@@ -1,4 +1,4 @@
-const CACHE_NAME = 'esperanto-x-converter-v2';
+const CACHE_NAME = 'esperanto-x-converter-v3';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
