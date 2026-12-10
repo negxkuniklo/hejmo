@@ -4,14 +4,16 @@
 
 ## 更新情報
 
+- 20261210: [Kuniklo-Truo](https://community.obsidian.md/themes/kuniklo-truo)（Obsidianコミュニティテーマ）を公開しました。
+- 20261210: [Kanvaso-Desegno](https://community.obsidian.md/plugins/kanvaso-desegno)（Obsidianコミュニティプラグイン）を公開しました。
 - 20261208: [NonnaSansJPEO](https://github.com/negxkuniklo/NonnaSansJPEO)を公開し、当サイトの使用フォントも変更しました。
 - 20261121: [ひと年齢↔うさぎ年齢](hito-usagi.html)を公開しました。
 - 20261117: HejmoのURLが変わりました。<https://Negxkuniklo.github.io/hejmo> → <https://negxkuniklo.net>
 - 20261107: [Teumo](Teumo.html)を公開しました。
 - 20261106: 全体のデザインを変更しました。
 - 20261106: Kernelに[日記を書くこと](Kernel/日記を書くこと.html)、[名探偵のジレンマ](Kernel/名探偵のジレンマ.html)を公開しました。
-- 20261105: [Marupo](https://github.com/Negxkuniklo/Marupo)を公開しました。
-- 20260814: [EsperantoXKonvertilo](EsperantoXKonvertilo/index.html)を公開しました。
+- 20261105: [Marupo](https://github.com/Negxkuniklo/Marupo)（Markdown→PDF変換ソフト）を公開しました。
+- 20260814: [EsperantoXKonvertilo](EsperantoXKonvertilo/index.html)（エスペラント文字をX方式で変換するサイト）を公開しました。
 - 20260807: [エスペラント風に日本語入力ができるGoogle日本語入力・Mozcのローマ字テーブル](https://github.com/Negxkuniklo/eo_japana_table)を公開しました。
 - 20260731: 公式設定を更新しました！
 - 20260501: [探偵昇格試験「消えた懐中時計の謎」](探偵昇格試験「消えた懐中時計の謎」/question.html)を公開しました。
@@ -53,7 +55,7 @@ OSSやLinux、それから万年筆なんかが好きです。
 
 - [Kernel](KernelIndex.html): 人生哲学
 - [GitHub](https://github.com/Negxkuniklo?tab=repositories): リポジトリ
--  [NonnaSansJPEO](https://github.com/negxkuniklo/NonnaSansJPEO): [ほのか新丸ゴシック](https://font.gloomy.jp/honoka-maru-gothic-dl.html)をベースにしたフォント。
+- [Obsidian Community](https://community.obsidian.md/users/negxkuniklo): Obsidianプラグイン+テーマ
 - [Chrome拡張機能](Chrome拡張機能.html): ChromeWebストアに公開している拡張機能
 - [タロットカードバトル](タロットカードバトル.html): タロットカードを使ったTCG。
 - [探偵昇格試験「消えた懐中時計の謎」](./探偵昇格試験「消えた懐中時計の謎」/question.html): 推理ゲーム
