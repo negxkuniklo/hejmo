@@ -7,6 +7,23 @@
     <meta name="viewport" content="width=device-width,maximum-scale=2">
     <meta name="color-scheme" content="only light">
     <meta name="theme-color" content="#9888cc">
+    <script>
+      (function () {
+        var theme = "light";
+        try {
+          if (localStorage.getItem("hejmo-theme") === "dark") {
+            theme = "dark";
+          }
+        } catch (e) {}
+        document.documentElement.setAttribute("data-theme", theme);
+        if (theme === "dark") {
+          var cs = document.querySelector('meta[name="color-scheme"]');
+          var tc = document.querySelector('meta[name="theme-color"]');
+          if (cs) cs.setAttribute("content", "dark");
+          if (tc) tc.setAttribute("content", "#13111c");
+        }
+      })();
+    </script>
     <link rel="icon" href="{{ '/assets/images/icon.jxl' | relative_url }}" type="image/jxl">
     <link rel="apple-touch-icon" href="{{ '/assets/images/icon.jxl' | relative_url }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,6 +41,23 @@
     <!-- HEADER -->
     <div id="header_wrap" class="outer">
         <header class="inner">
+          <button id="theme-toggle" class="theme-toggle" type="button" aria-label="ダークモードに切り替え" aria-pressed="false">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+            <span class="theme-toggle-label">ダーク</span>
+          </button>
           <h1 id="project_title"><a href="{{ '/' | relative_url }}">{{ site.title | default: site.github.repository_name }}</a></h1>
           <div class="header-divider" aria-hidden="true">🌙</div>
           <p id="project_tagline">{{ site.description | default: site.github.project_tagline }}</p>
@@ -72,5 +106,41 @@
         </p>
       </footer>
     </div>
+    <script>
+      (function () {
+        var STORAGE_KEY = "hejmo-theme";
+        var btn = document.getElementById("theme-toggle");
+        if (!btn) return;
+        var label = btn.querySelector(".theme-toggle-label");
+        var metaColorScheme = document.querySelector('meta[name="color-scheme"]');
+        var metaThemeColor = document.querySelector('meta[name="theme-color"]');
+
+        function applyTheme(theme) {
+          var isDark = theme === "dark";
+          document.documentElement.setAttribute("data-theme", isDark ? "dark" : "light");
+          btn.setAttribute("aria-pressed", isDark ? "true" : "false");
+          btn.setAttribute("aria-label", isDark ? "ライトモードに切り替え" : "ダークモードに切り替え");
+          if (label) label.textContent = isDark ? "ライト" : "ダーク";
+          if (metaColorScheme) metaColorScheme.setAttribute("content", isDark ? "dark" : "only light");
+          if (metaThemeColor) metaThemeColor.setAttribute("content", isDark ? "#13111c" : "#9888cc");
+        }
+
+        applyTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light");
+
+        btn.addEventListener("click", function () {
+          var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+          applyTheme(next);
+          try {
+            localStorage.setItem(STORAGE_KEY, next);
+          } catch (e) {}
+        });
+
+        window.addEventListener("storage", function (e) {
+          if (e.key === STORAGE_KEY) {
+            applyTheme(e.newValue === "dark" ? "dark" : "light");
+          }
+        });
+      })();
+    </script>
   </body>
 </html>
