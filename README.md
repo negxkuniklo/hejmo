@@ -4,6 +4,7 @@
 
 ## 更新情報
 
+- 20261224: ダークモードに切り替えられるようにしました。
 - 20261224: [UD Nonna Sans JPEO](https://github.com/negxkuniklo/UD-Nonna-Sans-JPEO)を公開しました。
 - 20261210: [Kuniklo-Truo](https://community.obsidian.md/themes/kuniklo-truo)（Obsidianコミュニティテーマ）を公開しました。
 - 20261210: [Kanvaso-Desegno](https://community.obsidian.md/plugins/kanvaso-desegno)（Obsidianコミュニティプラグイン）を公開しました。
