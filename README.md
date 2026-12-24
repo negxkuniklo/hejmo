@@ -59,11 +59,11 @@ OSSやLinux、それから万年筆なんかが好きです。
 - [GitHub](https://github.com/Negxkuniklo?tab=repositories): リポジトリ
 - [Obsidian Community](https://community.obsidian.md/users/negxkuniklo): Obsidianプラグイン+テーマ
 - [Chrome拡張機能](Chrome拡張機能.html): ChromeWebストアに公開している拡張機能
+- [EsperantoXKonvertilo](EsperantoXKonvertilo/index.html): X方式で入力したエスペラントを、特殊文字に出力するWebアプリ。
+- [ひと年齢↔うさぎ年齢](hito-usagi.html): 人間の年齢とうさぎの年齢を換算。
 - [タロットカードバトル](タロットカードバトル.html): タロットカードを使ったTCG。
 - [探偵昇格試験「消えた懐中時計の謎」](./探偵昇格試験「消えた懐中時計の謎」/question.html): 推理ゲーム
-- [EsperantoXKonvertilo](EsperantoXKonvertilo/index.html): X方式で入力したエスペラントを、特殊文字に出力するWebアプリ。
 - [Teumo](Teumo.html): 日常に、飾らないお茶時間を。
-- [ひと年齢↔うさぎ年齢](hito-usagi.html): 人間の年齢とうさぎの年齢を換算。
 
 ### SNS
 
@@ -73,11 +73,11 @@ OSSやLinux、それから万年筆なんかが好きです。
 - [YouTube](https://www.youtube.com/@negxkuniklo)
 - [Note](https://note.com/negxkuniklo)
 
-### グループ
+### VRChatグループ
 
-- [うさ耳集会](https://vrc.group/USAMM.9301)（VRChatグループ）
-- [たれみみのこ保全機構](https://vrc.group/LOPMM.4866)（VRChatグループ）
-- [VRC探偵事務所](https://vrc.group/4869.0956)（VRChatグループ）
+- [うさ耳集会](https://vrc.group/USAMM.9301)
+- [たれみみのこ保全機構](https://vrc.group/LOPMM.4866)
+- [VRC探偵事務所](https://vrc.group/4869.0956)
 
 ### ほしいものリスト
 
