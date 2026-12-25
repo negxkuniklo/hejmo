@@ -100,9 +100,11 @@
     <!-- FOOTER  -->
     <div id="footer_wrap" class="outer">
       <footer class="inner">
-        <p class="footer-motif" aria-hidden="true">── 🌙 ❄️ 🐇 ──</p>
         <p class="copyright">
-          <a href="{{ '/' | relative_url }}">{{ site.title | default: "Nonna Neĝkuniklo" }}</a>
+          <a class="footer-brand" href="{{ '/' | relative_url }}">
+            <img class="footer-icon" src="{{ '/assets/images/icon.png' | relative_url }}" alt="" width="28" height="28" loading="lazy" decoding="async">
+            <span>{{ site.title | default: "Nonna Neĝkuniklo" }}</span>
+          </a>
         </p>
       </footer>
     </div>
