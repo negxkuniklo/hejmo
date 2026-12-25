@@ -8,9 +8,13 @@ defaults:
   - scope:
       path: ""
     values:
-      image: /assets/images/ogp.jxl
+      image:
+        path: /assets/images/ogp.png
+        width: 1200
+        height: 630
 
 twitter:
+  username: Negxkuniklo
   card: summary_large_image
 
 kramdown:
