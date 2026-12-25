@@ -5,10 +5,10 @@
 ## 更新情報
 
 - 20261224: ダークモードに切り替えられるようにしました。
-- 20261224: [UD Nonna Sans JPEO](https://github.com/negxkuniklo/UD-Nonna-Sans-JPEO)を公開しました。
+- 20261224: [Nonna UD Gen Sans](https://github.com/negxkuniklo/Nonna-UD-Gen-Sans)を公開しました。
 - 20261210: [Kuniklo-Truo](https://community.obsidian.md/themes/kuniklo-truo)（Obsidianコミュニティテーマ）を公開しました。
 - 20261210: [Kanvaso-Desegno](https://community.obsidian.md/plugins/kanvaso-desegno)（Obsidianコミュニティプラグイン）を公開しました。
-- 20261208: [NonnaSansJPEO](https://github.com/negxkuniklo/NonnaSansJPEO)を公開し、当サイトの使用フォントも変更しました。
+- 20261208: [Nonna Honoka Sans](https://github.com/negxkuniklo/Nonna-Honoka-Sans)を公開し、当サイトの使用フォントも変更しました。
 - 20261121: [ひと年齢↔うさぎ年齢](hito-usagi.html)を公開しました。
 - 20261117: HejmoのURLが変わりました。<https://Negxkuniklo.github.io/hejmo> → <https://negxkuniklo.net>
 - 20261107: [Teumo](Teumo.html)を公開しました。
