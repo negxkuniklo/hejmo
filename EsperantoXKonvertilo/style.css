@@ -37,8 +37,8 @@
   --radius-full: 9999px;
   
   /* Fonts */
-  --font-sans: "Nonna Honoka Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-heading: "Nonna Honoka Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Nonna UD Gen Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-heading: "Nonna UD Gen Sans", -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 [data-theme="dark"] {
